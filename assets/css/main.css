@@ -4988,6 +4988,28 @@ input, select, textarea {
 			margin-bottom: 0.5rem;
 		}
 
+	#fakexplainer .game-preview {
+		display: block;
+		border: 1px solid #dedde4;
+		border-radius: 0.5rem;
+		overflow: hidden;
+		margin: 0.75rem 0;
+	}
+
+	#fakexplainer .game-preview img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
+	#fakexplainer summary {
+		cursor: pointer;
+		font-weight: bold;
+		line-height: 1.6;
+		padding: 0.5rem 0;
+		text-align: left;
+	}
+
 	/* Responsive YouTube / video embeds */
 	.video-embed {
 		position: relative;
